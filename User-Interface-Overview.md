@@ -1,1 +1,0 @@
-### In this section let's review all possible options in this project.
