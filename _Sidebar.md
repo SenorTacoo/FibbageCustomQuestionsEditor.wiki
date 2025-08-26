@@ -2,9 +2,9 @@
 
 **Getting Started**
 - [**User Interface Overview**](UserInterfaceOverview)
-  - [**Project**](Project)
-  - [**Settings**](Settings)
-  - [**Questions**](Questions)
-  - [**Single question**](SingleQuestion)
+  - [**Project Tab**](Project)
+  - [**Settings Tab**](Settings)
+  - [**Questions Tab**](Questions)
+  - [**Single Question Tab**](SingleQuestion)
 
 [**FAQ**](FAQ)
