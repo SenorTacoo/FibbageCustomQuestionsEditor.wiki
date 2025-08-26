@@ -1,0 +1,1 @@
+This section covers all the available options in the editor.
