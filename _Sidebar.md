@@ -3,9 +3,12 @@
 **Getting Started**
 - [**Installing**](Installing)
 - [**User Interface Overview**](UserInterfaceOverview)
-  - [**Project Tab**](Project)
-  - [**Settings Tab**](Settings)
-  - [**Questions Tab**](Questions)
-  - [**Single Question Tab**](SingleQuestion)
+  - [**Project Page**](ProjectsPage)
+    - [**Creating project**](CreatingProject)
+    - [**Importing project**](ImportingProject)
+    - [**Opening project**](OpeningProject)
+  - [**Settings Page**](SettingsPage)
+  - [**Questions Page**](QuestionsPage)
+  - [**Single Question Page**](SingleQuestionPage)
 
 [**FAQ**](FAQ)
