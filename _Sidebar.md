@@ -2,7 +2,7 @@
 
 **Getting Started**
 - [**Installing**](Installing)
-- [**User Interface Overview**](User-Interface-Overview)
+- **User Interface Overview**
   - [**Project Page**](Projects-Page)
     - [**Creating project**](Creating-Project)
     - [**Importing project**](Importing-Project)
