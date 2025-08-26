@@ -14,4 +14,4 @@ After filling the `Name` click **Ok**. This time you will be asked for which ver
 
 Click **OK**.
 
-Now the page changed to the [Questions Page](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/QuestionsPage)
+Now the page changed to the [Questions Page](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Questions-Page)
