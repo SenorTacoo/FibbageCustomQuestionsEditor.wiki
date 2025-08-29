@@ -46,3 +46,5 @@ These questions are used when playing *Fibbage Enough About You*. There are few 
 * Suggestions - Lies that are used by the game and when user clicks *Lie for me* button
 * Family Friendly - if not checked the question will not be visible when Family Friendly option in Fibbage is set.
 * Question Audio - Audio that is played when question is shown
+
+**Both questions** and **Suggestions** are mandatory for question to work.
