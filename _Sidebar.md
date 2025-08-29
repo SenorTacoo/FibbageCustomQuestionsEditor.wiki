@@ -7,6 +7,7 @@
     - [**Creating project**](Creating-Project)
     - [**Importing project**](Importing-Project)
     - [**Opening project**](Opening-Project)
+    - [**Removing project**](Removing-Project)
   - [**Settings Page**](Settings-Page)
   - [**Questions Page**](Questions-Page)
     - [**Adding question**](Adding-Question)
