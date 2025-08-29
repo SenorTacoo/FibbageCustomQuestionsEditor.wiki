@@ -11,9 +11,9 @@ In Fibbage3 there are 4 question types and every one have different fields you c
 * Suggestions - Lies that are used by the game and when user clicks *Lie for me* button
 * Family Friendly - if not checked the question will not be visible when Family Friendly option in Fibbage is set.
 * Question Audio - Audio that is played when question is shown
-* Correct Audio - Audio that is played when the truth answer is shown
+* Correct Audio - Audio that is played when the true answer is shown
 
-**Category**, **Question Text**, **Correct Text** and **Suggestions** are mandatory for question to work.
+**Category**, **Question Text**, **Answer** and **Suggestions** are mandatory for question to work.
 
 ***
 
@@ -27,7 +27,7 @@ This question have two answers so there are changes in the fields:
 * Alternate Spellings - if there is an alternate it **HAS TO** be split by |
 * Suggestions - Each suggestion **HAVE TO** be split by |
 
-**Category**, **Question Text**, **Correct Text** and **Suggestions** are mandatory for question to work.
+**Question**, **Answer** and **Suggestions** are mandatory for question to work.
 
 ***
 
@@ -39,7 +39,7 @@ This question may be picked randomly during the game. The fields are the same as
 * Social media name - if entered the question will show Twitter like screen during gameplay.
 * Picture - if entered the question will show picture during gameplay.
 
-**Category**, **Question Text**, **Correct Text** and **Suggestions** are mandatory for question to work.
+**Category**, **Question**, **Answer** and **Suggestions** are mandatory for question to work.
 You can leave **Social media name** and **Picture** empty, or fill only one of them.
 
 ***
@@ -54,3 +54,5 @@ These questions are used when playing *Fibbage Enough About You*. There are few 
 * Suggestions - Lies that are used by the game and when user clicks *Lie for me* button
 * Family Friendly - if not checked the question will not be visible when Family Friendly option in Fibbage is set.
 * Question Audio - Audio that is played when question is shown
+
+**Both questions** and **Suggestions** are mandatory for question to work.
