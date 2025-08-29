@@ -15,5 +15,8 @@
     - [**Copying question**](Copying-Question)
     - [**Moving question**](Moving-Question)
   - [**Single Question Page**](Single-Question-Page)
+    - [**Editing FibbageXL, Fibbage2 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage-Question)
+    - [**Editing Fibbage3 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage3-Question)
+    - [**Editing Fibbage4 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage4-Question)
 
 [**FAQ**](FAQ)
