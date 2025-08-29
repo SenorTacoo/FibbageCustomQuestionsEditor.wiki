@@ -33,7 +33,7 @@ This question have two answers so there are changes in the fields:
 
 # Special
 
-<img width="1199" height="1408" alt="image" src="https://github.com/user-attachments/assets/4860312c-cb7f-4afc-9696-57c9600ae198" />
+<img width="799" height="938" alt="image" src="https://github.com/user-attachments/assets/4860312c-cb7f-4afc-9696-57c9600ae198" />
 
 This question may be picked randomly during the game. The fields are the same as Round 1 + Round 2 with addition of:
 * Social media name - if entered the question will show Twitter like screen during gameplay.
