@@ -19,5 +19,3 @@
     - [**Editing FibbageXL, Fibbage2 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage-Question)
     - [**Editing Fibbage3 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage3-Question)
     - [**Editing Fibbage4 Question**](https://github.com/SenorTacoo/FibbageCustomQuestionsEditor/wiki/Editing-Fibbage4-Question)
-
-[**FAQ**](FAQ)
