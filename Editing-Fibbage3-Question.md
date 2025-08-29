@@ -49,8 +49,8 @@ You can leave **Social media name** and **Picture** empty, or fill only one of t
 <img width="799" height="659" alt="image" src="https://github.com/user-attachments/assets/8775e209-84ba-4fcc-b443-dd206ed6cd0d" />
 
 These questions are used when playing *Fibbage Enough About You*. There are few fields:
-* Question when asked for truth - question visible only for user's device when the game asks you for a truthfully answer
-* Question when picking truth - question visible for all users when
+* Question when asked for truth - question visible only on user's device when the game asks you to answer truthfully
+* Question when picking truth - question visible for all users
 * Suggestions - Lies that are used by the game and when user clicks *Lie for me* button
 * Family Friendly - if not checked the question will not be visible when Family Friendly option in Fibbage is set.
 * Question Audio - Audio that is played when question is shown
