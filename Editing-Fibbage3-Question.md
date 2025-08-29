@@ -22,7 +22,7 @@ In Fibbage3 there are 4 question types and every one have different fields you c
 <img width="799" height="632" alt="image" src="https://github.com/user-attachments/assets/b5251a50-9a1e-45c1-910c-a5d2a51a6bfa" />
 
 This question have two answers so there are changes in the fields:
-* Question - there **HAVE TO** be two <BLANKS>'s
+* Question - there **HAVE TO** be two BLANKS's
 * Answer - answer **HAVE TO** be split by |
 * Alternate Spellings - if there is an alternate it **HAS TO** be split by |
 * Suggestions - Each suggestion **HAVE TO** be split by |
