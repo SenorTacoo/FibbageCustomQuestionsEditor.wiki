@@ -9,6 +9,11 @@
     - [**Opening project**](Opening-Project)
   - [**Settings Page**](Settings-Page)
   - [**Questions Page**](Questions-Page)
+    - [**Adding question**](Adding-Question)
+    - [**Editing question**](Editing-Question)
+    - [**Removing question**](Removing-Question)
+    - [**Copying question**](Copying-Question)
+    - [**Moving question**](Moving-Question)
   - [**Single Question Page**](Single-Question-Page)
 
 [**FAQ**](FAQ)
